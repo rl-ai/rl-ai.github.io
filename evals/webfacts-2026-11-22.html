@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Publishing tuned models for evidence checking | RL AI</title>
+  <meta name="description" content="RL AI plans to publish tuned evidence-checking models and their evaluation results.">
+  <link rel="canonical" href="https://rl-ai.github.io/evals/webfacts-2026-11-22.html">
+  <style>
+    :root { color-scheme: light dark; --bg: #f6f7f9; --text: #1c2330; --muted: #4d5a6e; --border: #d4dce7; --link: #0b58bd; }
+    @media (prefers-color-scheme: dark) { :root { --bg: #121823; --text: #eef2fa; --muted: #bac5d5; --border: #3b485b; --link: #91bfff; } }
+    * { box-sizing: border-box; }
+    body { margin: 0; background: var(--bg); color: var(--text); font: 17px/1.6 -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+    main { max-width: 760px; margin: 0 auto; padding: 38px 20px 64px; }
+    header { margin-bottom: 28px; }
+    h1 { font-size: clamp(1.9rem, 5vw, 2.6rem); line-height: 1.13; margin: 16px 0 8px; letter-spacing: -.025em; }
+    h2 { font-size: 1.25rem; margin: 28px 0 8px; }
+    p { margin: 0 0 14px; }
+    time, caption { color: var(--muted); }
+    a { color: var(--link); }
+    .table { overflow-x: auto; }
+    table { border-collapse: collapse; width: 100%; font-size: .9rem; }
+    caption { text-align: left; margin: 0 0 6px; }
+    th, td { border-bottom: 1px solid var(--border); padding: 9px 10px 9px 0; text-align: left; vertical-align: top; }
+    td { white-space: nowrap; font-variant-numeric: tabular-nums; }
+    tbody th { font-weight: 500; }
+  </style>
+</head>
+<body>
+  <main>
+    <article>
+      <header>
+        <a href="/">RL AI</a>
+        <h1>Publishing tuned models for evidence checking</h1>
+        <time datetime="2026-11-22">November 22, 2026</time>
+      </header>
+      <p>We’ll publish task-specific tuned models alongside their evaluation results. The first release we’re working on is a Qwen3-8B adapter for checking whether a document supports a claim. We’ll release it once it passes tests on unseen documents and regression checks for unrelated tasks.</p>
+
+      <h2>What the pilot is based on</h2>
+      <p>We used the most recent 24 hours of first-pass Webfacts reviews to set the pilot’s case mix. That window represents about 49% of all first-pass Webfacts reviews in the seven days we examined. The pilot uses original synthetic documents and claims, sampled to approximate the proportions below.</p>
+      <div class="table">
+        <table>
+          <caption>Share of first-pass Webfacts reviews in the latest 24 hours</caption>
+          <thead><tr><th scope="col">Case type</th><th scope="col">Share</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">Original supported claims</th><td>49%</td></tr>
+            <tr><th scope="row">Numeric edits</th><td>49%</td></tr>
+            <tr><th scope="row">Paraphrases and harder false claims</th><td>2%</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h2>What we’ll report with the model</h2>
+      <p>We’ll compare the original and tuned models on the same held-out documents and report missed supported claims, false positives, and how often a case needs a second review. We’ll track how the case mix changes and keep a separate test for rarer categories, where aggregate scores can hide regressions.</p>
+    </article>
+  </main>
+</body>
+</html>
