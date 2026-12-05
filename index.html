@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>RL AI</title>
+<title>RL AI · Ray Canivel</title>
 <meta name="description" content="RL AI builds open-source AI applications: autonomous agents that do real work, run on your own hardware, and stay under your control. First product: Aerial, in pilot.">
 <style>
   :root { color-scheme: light dark; }
@@ -49,11 +49,28 @@
 <body>
 <div class="wrap">
   <header class="top">
-    <div class="kicker">RL AI</div>
-    <h1>Open-source AI applications that run on your hardware.</h1>
-    <p class="lede">We build autonomous agents that do real work, run on your own machines, and stay under your control.</p>
+    <div class="kicker">RL AI · Ray Canivel</div>
+    <h1>Training signal from data that's already verified.</h1>
+    <p class="lede">I build RL environments, evaluation sets and training data for open-weight models from sources with built-in ground truth, starting with software history, where a change's own tests decide the reward.</p>
   </header>
 
+  <section id="research">
+    <div class="card">
+      <h2>Research: local RLVR</h2>
+      <ul class="feat">
+        <li><b>Latest:</b> GRPO on Qwen4-35B-A3B beat the base model on held-out code: +3.9 points (95% CI +0.5 to +7.4), with no loss on HumanEval.</li>
+        <li><b>Method:</b> every run has a pre-registered run card (hypothesis and pass/fail gates committed before the run); failed runs stay on the record.</li>
+        <li><b>Coming:</b> an open environment and dataset of verified software tasks with difficulty ratings, and multi-step maintenance tasks for agents.</li>
+      </ul>
+      <div class="links">
+        <a class="btn primary" href="https://github.com/rl-ai/local-rlvr">local-rlvr on GitHub</a>
+        <a class="btn ghost" href="https://rlailabs.substack.com">Write-ups</a>
+        <a class="btn ghost" href="mailto:ray@rlai.io">Contact</a>
+      </div>
+    </div>
+  </section>
+
+  <h2 style="margin-top:44px">Tools the experiments run on</h2>
   <section id="aerial">
     <div class="card">
       <h2>Aerial <span class="badge">PILOT · BETA</span></h2>
@@ -87,12 +104,12 @@
   </section>
 
   <section id="origin">
-    <h2>Where we came from</h2>
-    <p>RL AI started in AI-assisted investing research: market-data pipelines, backtesting and model evaluation for systematic strategies. That work taught the habits Aerial runs on: evidence over claims, reproducible workflows and careful outputs.</p>
+    <h2>Background</h2>
+    <p>14 years of data science and data engineering, at Meta and on A/B testing at Apple; independent since 2025. RL AI started in AI-assisted investing research, which set the habits the work runs on: evidence over claims and reproducible workflows.</p>
     <p class="muted">Nothing on this site is financial advice.</p>
   </section>
 
-  <footer>RL AI · <a href="https://github.com/rl-ai">github.com/rl-ai</a></footer>
+  <footer>RL AI · Ray Canivel · <a href="mailto:ray@rlai.io">ray@rlai.io</a> · <a href="https://github.com/rl-ai">github.com/rl-ai</a> · <a href="https://rlailabs.substack.com">rlailabs.substack.com</a></footer>
 </div>
 </body>
 </html>
