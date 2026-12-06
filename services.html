@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Services · RL AI</title>
+<meta name="description" content="Evals and benchmarks, calibration, training runs and verified datasets on your data.">
+<style>
+  :root { color-scheme: light dark; }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; padding: 0 0 64px;
+    font: 16px/1.55 -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    background: #f6f7f9; color: #1c2330;
+  }
+  .wrap { max-width: 760px; margin: 0 auto; padding: 0 20px; }
+  header.top { padding: 52px 0 8px; }
+  h1 { font-size: 34px; line-height: 1.15; margin: 0 0 12px; letter-spacing: -0.6px; }
+  h2 { font-size: 21px; margin: 0 0 12px; letter-spacing: -0.3px; }
+  p { margin: 0 0 12px; }
+  a { color: #0b62d6; }
+  section { margin-top: 44px; }
+  .kicker { font-size: 12px; letter-spacing: 1.4px; text-transform: uppercase; color: #7a8496; margin-bottom: 6px; }
+  .lede { font-size: 18px; color: #3a4456; }
+  .card { background: #fff; border: 1px solid #dde2ea; border-radius: 10px; padding: 18px 20px; margin: 12px 0; }
+  .badge { display: inline-block; font-size: 11px; font-weight: 700; letter-spacing: 0.5px; padding: 2px 8px; border-radius: 4px; background: #fdf3d7; border: 1px solid #e7d28a; color: #6b5410; vertical-align: 3px; margin-left: 6px; }
+  ul.feat { padding-left: 18px; margin: 10px 0 14px; }
+  ul.feat li { margin: 6px 0; }
+  .links { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 8px; }
+  .btn { display: inline-block; padding: 9px 14px; border-radius: 8px; text-decoration: none; font-weight: 600; font-size: 15px; border: 1px solid #0b62d6; }
+  .btn.primary { background: #0b62d6; color: #fff; }
+  .btn.ghost { color: #0b62d6; background: transparent; }
+  .muted { color: #5a6577; font-size: 14px; }
+  footer { margin-top: 56px; border-top: 1px solid #dde2ea; padding-top: 18px; color: #5a6577; font-size: 14px; }
+  @media (prefers-color-scheme: dark) {
+    body { background: #101319; color: #dfe4ec; }
+    .lede { color: #c3cad6; }
+    .muted, footer, .kicker { color: #98a2b3; }
+    .card { background: #171c25; border-color: #2a3140; }
+    footer { border-top-color: #2a3140; }
+    a { color: #6aa6ff; }
+    .btn { border-color: #6aa6ff; }
+    .btn.primary { background: #2f7de1; color: #fff; }
+    .btn.ghost { color: #6aa6ff; }
+    .badge { background: #3a3014; border-color: #6b5a1f; color: #f0d98a; }
+  }
+  table { border-collapse: collapse; width: 100%; margin: 10px 0 16px; font-size: 15px; }
+  th, td { text-align: left; vertical-align: top; padding: 8px 10px; border-bottom: 1px solid #dde2ea; }
+  th { font-weight: 600; }
+  nav.back { padding-top: 28px; font-size: 14px; }
+  h2 { margin-top: 32px; }
+  @media (prefers-color-scheme: dark) { th, td { border-bottom-color: #2a3140; } }
+</style>
+</head>
+<body>
+<div class="wrap">
+<nav class="back"><a href="./">← RL AI · Ray Canivel</a> · <a href="./#work">Work with me</a></nav>
+<div class="card" style="margin-top:20px">
+<h1>RL AI · Training and evaluation on your verified data</h1>
+<p><strong>For:</strong> teams with data that already has ground truth (a codebase and its tests, a knowledge base of approved answers, labelled decisions) that want a model trained or measured on it. Contact: <a href="mailto:ray@rlai.io">ray@rlai.io</a></p>
+<h2>What I offer</h2>
+<table><thead><tr><th>Service</th><th>What you get</th><th>How success is measured</th></tr></thead><tbody><tr><td><strong>Evals and benchmarks</strong></td><td>A held-out evaluation set built from your data, with pass/fail bars and difficulty ratings per item, plus scores for the models you're considering</td><td>Agreed bars, set before scoring; results with confidence intervals</td></tr><tr><td><strong>Calibration</strong></td><td>An audit of your current evals or LLM judges: label quality, judge agreement, where scores mislead</td><td>Disagreement rates against an independent check; a fixed or replaced judge</td></tr><tr><td><strong>Training runs</strong></td><td>A tuned open-weight model (LoRA adapters) trained with RL or distillation on your tasks, on your hardware or ours</td><td>Pre-registered gates: gain on held-out tasks, no loss on agreed guard benchmarks</td></tr><tr><td><strong>Verified datasets</strong></td><td>Training and eval data from your sources, verified by execution or construction, licence and secret checked</td><td>Soundness checks on every item; a sample read by hand</td></tr></tbody></table>
+<h2>How an engagement runs</h2>
+<ol class="feat"><li><strong>Scope (1 call):</strong> the decision the model or eval should support, the data available, the guard benchmarks.</li><li><strong>Pilot card:</strong> hypothesis, pass/fail gates and fail-fast stages written before any work; you sign off.</li><li><strong>Run:</strong> cheap checks first; the expensive work runs only if they pass.</li><li><strong>Report:</strong> results card, SWOT, and what to do next. Negative results are reported as they come out.</li></ol>
+<p>Your data stays yours: private data never trains public models or appears in public results.</p>
+<h2>Proof</h2>
+<p>Local RL on public code beat its base model on held-out commits (+3.9 points, 95% CI +0.5 to +7.4); every run is public with its gates: <a href="https://github.com/rl-ai/local-rlvr.">github.com/rl-ai/local-rlvr.</a> Taking a small number of engagements.</p>
+</div>
+<footer>RL AI · Ray Canivel · <a href="mailto:ray@rlai.io">ray@rlai.io</a> · <a href="https://github.com/rl-ai">github.com/rl-ai</a> · <a href="https://rlailabs.substack.com">rlailabs.substack.com</a></footer>
+</div>
+</body>
+</html>

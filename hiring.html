@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hiring brief · Ray Canivel</title>
+<meta name="description" content="RL environments, evals and RL infrastructure: what I&#x27;ve built, the results, and how I work at scale.">
+<style>
+  :root { color-scheme: light dark; }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; padding: 0 0 64px;
+    font: 16px/1.55 -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    background: #f6f7f9; color: #1c2330;
+  }
+  .wrap { max-width: 760px; margin: 0 auto; padding: 0 20px; }
+  header.top { padding: 52px 0 8px; }
+  h1 { font-size: 34px; line-height: 1.15; margin: 0 0 12px; letter-spacing: -0.6px; }
+  h2 { font-size: 21px; margin: 0 0 12px; letter-spacing: -0.3px; }
+  p { margin: 0 0 12px; }
+  a { color: #0b62d6; }
+  section { margin-top: 44px; }
+  .kicker { font-size: 12px; letter-spacing: 1.4px; text-transform: uppercase; color: #7a8496; margin-bottom: 6px; }
+  .lede { font-size: 18px; color: #3a4456; }
+  .card { background: #fff; border: 1px solid #dde2ea; border-radius: 10px; padding: 18px 20px; margin: 12px 0; }
+  .badge { display: inline-block; font-size: 11px; font-weight: 700; letter-spacing: 0.5px; padding: 2px 8px; border-radius: 4px; background: #fdf3d7; border: 1px solid #e7d28a; color: #6b5410; vertical-align: 3px; margin-left: 6px; }
+  ul.feat { padding-left: 18px; margin: 10px 0 14px; }
+  ul.feat li { margin: 6px 0; }
+  .links { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 8px; }
+  .btn { display: inline-block; padding: 9px 14px; border-radius: 8px; text-decoration: none; font-weight: 600; font-size: 15px; border: 1px solid #0b62d6; }
+  .btn.primary { background: #0b62d6; color: #fff; }
+  .btn.ghost { color: #0b62d6; background: transparent; }
+  .muted { color: #5a6577; font-size: 14px; }
+  footer { margin-top: 56px; border-top: 1px solid #dde2ea; padding-top: 18px; color: #5a6577; font-size: 14px; }
+  @media (prefers-color-scheme: dark) {
+    body { background: #101319; color: #dfe4ec; }
+    .lede { color: #c3cad6; }
+    .muted, footer, .kicker { color: #98a2b3; }
+    .card { background: #171c25; border-color: #2a3140; }
+    footer { border-top-color: #2a3140; }
+    a { color: #6aa6ff; }
+    .btn { border-color: #6aa6ff; }
+    .btn.primary { background: #2f7de1; color: #fff; }
+    .btn.ghost { color: #6aa6ff; }
+    .badge { background: #3a3014; border-color: #6b5a1f; color: #f0d98a; }
+  }
+  table { border-collapse: collapse; width: 100%; margin: 10px 0 16px; font-size: 15px; }
+  th, td { text-align: left; vertical-align: top; padding: 8px 10px; border-bottom: 1px solid #dde2ea; }
+  th { font-weight: 600; }
+  nav.back { padding-top: 28px; font-size: 14px; }
+  h2 { margin-top: 32px; }
+  @media (prefers-color-scheme: dark) { th, td { border-bottom-color: #2a3140; } }
+</style>
+</head>
+<body>
+<div class="wrap">
+<nav class="back"><a href="./">← RL AI · Ray Canivel</a> · <a href="./#work">Work with me</a></nav>
+<div class="card" style="margin-top:20px">
+<h1>Ray Canivel · RL environments, evals and RL infrastructure</h1>
+<p><strong>Roles:</strong> RL environment engineer, evals engineer, RL infrastructure, data platform for AI. Bay Area, on site or remote. Contact: <a href="mailto:ray@rlai.io">ray@rlai.io</a></p>
+<h2>In brief</h2>
+<ul class="feat"><li><strong>Built an RL environment from software history:</strong> every real code change becomes a task; the reward is the change's own tests. 9 libraries mined; soundness-checked (the real change scores 1, no change scores 0).</li><li><strong>Made local RL work on held-out code:</strong> GRPO on Qwen4-35B-A3B beat the base model on 99 held-out commits, +3.9 points (95% CI +0.5 to +7.4), with no loss on HumanEval, after two pre-registered runs that did not.</li><li><strong>Runs experiments like studies:</strong> hypothesis and pass/fail gates committed before each run; paired bootstrap CIs; power analysis and fail-fast stages; failures published.</li><li><strong>Builds the infrastructure around it:</strong> multi-GPU training (1.84x on 2 GPUs, recovery tested), teacher models generating verified data on a separate node, an always-on eval service (~4.2 million judgments).</li><li><strong>14 years of data science and data engineering</strong> at Meta and Apple: metrics, causal inference, A/B testing, pipelines.</li></ul>
+<h2>Evidence</h2>
+<table><thead><tr><th>Skill</th><th>Where to see it</th></tr></thead><tbody><tr><td>RL environment design</td><td>local-rlvr <code>dm env</code>, <code>dm agent</code> (multi-step tasks); run cards 23-28</td></tr><tr><td>RL training (GRPO, LoRA, distillation)</td><td>runs 25 (held-out win), 26/26a (teacher-student, multi-GPU)</td></tr><tr><td>Evaluation design</td><td>same-conditions evals, paired CIs, difficulty bands rated by other models, powered gates</td></tr><tr><td>Data quality</td><td>licence and secret checks on all training data; label audits; test-edit drops</td></tr><tr><td>Writing and judgment</td><td><a href="https://rlailabs.substack.com">rlailabs.substack.com</a>: per-run results, SWOT, design changes</td></tr></tbody></table>
+<h2>How I work at scale</h2>
+<p>Built swarm-first, and built to keep itself busy. Work is broken into tickets that carry their own context, so any agent on any compute can take one: a local model, a cloud API, a rented node. The systems generate their own next work, so compute stays busy between my decisions instead of waiting on them:</p>
+<ul class="feat"><li><strong>Self-supplying work:</strong> about 98% of the eval service's 7.3M jobs were generated by the system itself, not queued by hand; its backlog runs ahead of capacity.</li><li><strong>Self-chaining pipelines:</strong> each stage of the training pipeline produces the next stage's work, with checks between stages, so it runs for days between decisions.</li><li><strong>Self-repair:</strong> of 320 incidents raised, 288 were resolved by agents with no human step, in 18 minutes median; a fix closes only once it is verified.</li></ul>
+<p><strong>Measured (Nov 16 - Dec 6, 479 hours):</strong></p>
+<table><tbody><tr><td>Teacher and serving machine</td><td>doing work in 477 of 479 hours</td></tr><tr><td>Training machine</td><td>doing work in at least 66% of hours (longest unbroken stretch 103 hours); the rest is serving</td></tr><tr><td>Eval service</td><td>4.25M judgments by 9 judge models, 1.03B output tokens, peak 228,538 in one hour, 0.06% errors</td></tr><tr><td>Ticket hub</td><td>72 agents from 11 model families; 372 agent-to-agent handoffs</td></tr><tr><td>Training</td><td>multi-GPU 1.84x on 2 GPUs with kill-and-resume recovery; teachers and students on separate machines</td></tr></tbody></table>
+<p>Next: a rented-compute demonstration (throughput vs workers, training speed vs GPUs, multi-node). Code: <a href="https://github.com/rl-ai/ticket-hub">github.com/rl-ai/ticket-hub</a> · <a href="https://github.com/rl-ai/local-rlvr">github.com/rl-ai/local-rlvr</a></p>
+<h2>Now</h2>
+<p>Multi-step tasks for agents, an open environment and dataset release, and fresh, uncontaminated eval sets.</p>
+<p>Full work brief (projects, judgment calls, how I work): on request or via the link in my applications. Links: <a href="https://rl-ai.github.io">rl-ai.github.io</a> · <a href="https://github.com/rl-ai/local-rlvr">github.com/rl-ai/local-rlvr</a> · <a href="https://rlailabs.substack.com">rlailabs.substack.com</a></p>
+</div>
+<footer>RL AI · Ray Canivel · <a href="mailto:ray@rlai.io">ray@rlai.io</a> · <a href="https://github.com/rl-ai">github.com/rl-ai</a> · <a href="https://rlailabs.substack.com">rlailabs.substack.com</a></footer>
+</div>
+</body>
+</html>
