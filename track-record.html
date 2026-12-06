@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Track record · RL AI</title>
+<meta name="description" content="A dated record of results, releases and systems from RL AI, failures included.">
+<style>
+  :root { color-scheme: light dark; }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; padding: 0 0 64px;
+    font: 16px/1.55 -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    background: #f6f7f9; color: #1c2330;
+  }
+  .wrap { max-width: 760px; margin: 0 auto; padding: 0 20px; }
+  header.top { padding: 52px 0 8px; }
+  h1 { font-size: 34px; line-height: 1.15; margin: 0 0 12px; letter-spacing: -0.6px; }
+  h2 { font-size: 21px; margin: 0 0 12px; letter-spacing: -0.3px; }
+  p { margin: 0 0 12px; }
+  a { color: #0b62d6; }
+  section { margin-top: 44px; }
+  .kicker { font-size: 12px; letter-spacing: 1.4px; text-transform: uppercase; color: #7a8496; margin-bottom: 6px; }
+  .lede { font-size: 18px; color: #3a4456; }
+  .card { background: #fff; border: 1px solid #dde2ea; border-radius: 10px; padding: 18px 20px; margin: 12px 0; }
+  .badge { display: inline-block; font-size: 11px; font-weight: 700; letter-spacing: 0.5px; padding: 2px 8px; border-radius: 4px; background: #fdf3d7; border: 1px solid #e7d28a; color: #6b5410; vertical-align: 3px; margin-left: 6px; }
+  ul.feat { padding-left: 18px; margin: 10px 0 14px; }
+  ul.feat li { margin: 6px 0; }
+  .links { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 8px; }
+  .btn { display: inline-block; padding: 9px 14px; border-radius: 8px; text-decoration: none; font-weight: 600; font-size: 15px; border: 1px solid #0b62d6; }
+  .btn.primary { background: #0b62d6; color: #fff; }
+  .btn.ghost { color: #0b62d6; background: transparent; }
+  .muted { color: #5a6577; font-size: 14px; }
+  footer { margin-top: 56px; border-top: 1px solid #dde2ea; padding-top: 18px; color: #5a6577; font-size: 14px; }
+  @media (prefers-color-scheme: dark) {
+    body { background: #101319; color: #dfe4ec; }
+    .lede { color: #c3cad6; }
+    .muted, footer, .kicker { color: #98a2b3; }
+    .card { background: #171c25; border-color: #2a3140; }
+    footer { border-top-color: #2a3140; }
+    a { color: #6aa6ff; }
+    .btn { border-color: #6aa6ff; }
+    .btn.primary { background: #2f7de1; color: #fff; }
+    .btn.ghost { color: #6aa6ff; }
+    .badge { background: #3a3014; border-color: #6b5a1f; color: #f0d98a; }
+  }
+  .strip { display:grid; grid-template-columns: repeat(4, 1fr); gap: 10px; margin: 18px 0 8px; }
+  .stat { background:#fff; border:1px solid #dde2ea; border-radius:10px; padding:12px 14px; }
+  .stat b { display:block; font-size: 22px; letter-spacing:-0.4px; }
+  .stat span { font-size: 13px; color:#5a6577; }
+  ol.tl { list-style:none; padding:0; margin: 8px 0; }
+  ol.tl li { padding: 10px 0; border-bottom: 1px solid #dde2ea; }
+  ol.tl .d { font-size: 13px; color:#5a6577; display:block; }
+  ol.tl .neg { font-size: 11px; font-weight:700; padding:1px 6px; border-radius:4px; border:1px solid #c9ced8; color:#5a6577; margin-left:6px; }
+  nav.back { padding-top: 28px; font-size: 14px; }
+  @media (max-width: 620px) { .strip { grid-template-columns: repeat(2, 1fr); } }
+  @media (prefers-color-scheme: dark) { .stat { background:#171c25; border-color:#2a3140; } .stat span, ol.tl .d { color:#98a2b3; } ol.tl li { border-bottom-color:#2a3140; } ol.tl .neg { border-color:#3a4352; color:#98a2b3; } }
+</style>
+</head>
+<body>
+<div class="wrap">
+<nav class="back"><a href="./">← RL AI · Ray Canivel</a> · <a href="./#work">Work with me</a></nav>
+<header class="top" style="padding-top:24px">
+  <div class="kicker">Track record</div>
+  <h1>Results, releases and systems, dated.</h1>
+  <p class="lede">Every line links to its evidence where it's public. Failed runs stay on the record.</p>
+</header>
+<div class="strip">
+  <div class="stat"><b>+3.9 pts</b><span>held-out gain, 95% CI +0.5 to +7.4</span></div>
+  <div class="stat"><b>4.25M</b><span>evaluations run in two weeks</span></div>
+  <div class="stat"><b>72 agents</b><span>from 11 model families</span></div>
+  <div class="stat"><b>90%</b><span>of incidents self-resolved by agents</span></div>
+</div>
+<section style="margin-top:28px">
+<ol class="tl">
+<li><span class="d">Dec 5, 2026</span>Agents resolved 288 of 320 incidents with no human step, 18 minutes median; the teacher and serving machine did work in 477 of 479 hours (Nov 16 - Dec 6).</li>
+<li><span class="d">Dec 5, 2026</span>Multi-step tasks for agents: environment built, 111 tasks, every one soundness-checked.</li>
+<li><span class="d">Dec 5, 2026</span>Five more libraries mined: 203 tasks, 107 held out by date (494 single-commit tasks in all).</li>
+<li><span class="d">Dec 5, 2026</span>Multi-GPU training passed all four gates: 1.84x on 2 GPUs, gradient sync 6.5% of step time, matching loss, recovery verified.</li>
+<li><span class="d">Dec 5, 2026</span>First distillation cell did not transfer (held-out +0.3); next cells keep the teacher's reasoning. <span class="neg">negative</span></li>
+<li><span class="d">Dec 5, 2026</span>Run 25: local RL beat its base model on 99 held-out commits, +3.9 points (95% CI +0.5 to +7.4), no loss on HumanEval. <a href="https://rlailabs.substack.com/p/update-local-rl-beats-the-base-model">Write-up →</a></li>
+<li><span class="d">Dec 5, 2026</span>Caught a HumanEval scorer bug that failed correct answers, before it affected a published result. <a href="https://github.com/rl-ai/local-rlvr/blob/main/runs/25-qwen4-grpo-code.md">Run card →</a></li>
+<li><span class="d">Dec 4, 2026</span>Diagnosed why the first runs couldn't learn: adapter too narrow, 91% of answers cut off by the reasoning budget. <a href="https://github.com/rl-ai/local-rlvr/blob/main/runs/24b-run24-diagnostics.md">Run card →</a></li>
+<li><span class="d">Dec 3, 2026</span>Run 24: a difficulty filter restored the learning signal; held-out stayed flat (-1.0, CI -3.7 to +1.5). <span class="neg">negative</span> <a href="https://github.com/rl-ai/local-rlvr/blob/main/runs/24-difficulty-filtered-grpo.md">Run card →</a></li>
+<li><span class="d">Dec 3, 2026</span>Run 23: first GRPO on code commits; flat on held-out (-0.5, CI -6.3 to +5.4); all three gates failed and published. <span class="neg">negative</span> <a href="https://github.com/rl-ai/local-rlvr/blob/main/runs/23-grpo-code-curve.md">Run card →</a></li>
+<li><span class="d">Nov 25, 2026</span>Judge model fine-tuned on labels known by construction: 80.8% held-out vs 61.8% stock. A consensus-label version was stopped (it learned its judges' errors), and a GRPO version was held back (it lost out of distribution).</li>
+<li><span class="d">Nov 21, 2026</span>Always-on eval service live: 4.25M judgments by 9 judge models in two weeks, peak 228,538 in one hour, 0.06% errors.</li>
+<li><span class="d">Jul 2026</span>Ticket hub becomes the shared record for agents: 72 agents from 11 model families take and hand off work through it. <a href="https://github.com/rl-ai/ticket-hub">ticket-hub →</a></li>
+</ol>
+</section>
+<footer>RL AI · Ray Canivel · <a href="mailto:ray@rlai.io">ray@rlai.io</a> · <a href="https://github.com/rl-ai">github.com/rl-ai</a> · <a href="https://rlailabs.substack.com">rlailabs.substack.com</a></footer>
+</div>
+</body>
+</html>
